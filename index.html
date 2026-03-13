@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Inicio</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+    <header>
+
+        <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+
+            <div class="container">
+
+                <a class="navbar-brand fw-bold d-flex align-items-center" href="index.html">
+
+                    <img src="img/logo.png" alt="logo" class="logo">
+
+                    Cursos Tec
+
+                </a>
+
+                <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="menu">
+
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="index.html">Início</a></li>
+                        <li class="nav-item"><a class="nav-link" href="cursos.html">Cursos</a></li>
+                        <li class="nav-item"><a class="nav-link" href="sobre.html">Sobre</a></li>
+                        <li class="nav-item"><a class="nav-link" href="interesses.html">Área de interesses</a></li>
+                    </ul>
+
+                </div>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+
+    <section class="hero d-flex align-items-center text-center text-white">
+        <div class="container">
+            <h1 class="display-4 fw-bold">Aprenda novas habilidades online</h1>
+            <p class="lead mb-4">Cursos profissionais com certificado</p>
+            <a href="cursos.html" class="btn btn-primary btn-lg me-2">Ver Cursos</a>
+            <a href="https://wa.me/5500000000000" target="_blank" class="btn btn-success btn-lg">Falar no WhatsApp</a>
+        </div>
+    </section>
+
+
+    <section class="container my-5">
+        <input id="search" class="form-control form-control-lg" placeholder="🔎 Buscar cursos...">
+    </section>
+
+
+    <section class="container pb-5">
+
+        <h2 class="mb-4">Cursos em destaque</h2>
+
+        <div class="row g-4" id="courses">
+
+            <div class="col-md-4 course" data-name="html">
+                <div class="card shadow course-card">
+                    <img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4" class="card-img-top">
+                    <div class="card-body">
+                        <h5 class="card-title">Curso de HTML</h5>
+                        <p>40 aulas</p>
+                        <p class="fw-bold">R$ 49,90</p>
+                        <button class="btn btn-primary w-100">Ver curso</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 course" data-name="javascript">
+                <div class="card shadow course-card">
+                    <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c" class="card-img-top">
+                    <div class="card-body">
+                        <h5 class="card-title">JavaScript</h5>
+                        <p>50 aulas</p>
+                        <p class="fw-bold">R$ 69,90</p>
+                        <button class="btn btn-primary w-100">Ver curso</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 course" data-name="design">
+                <div class="card shadow course-card">
+                    <img src="https://images.unsplash.com/photo-1492724441997-5dc865305da7" class="card-img-top">
+                    <div class="card-body">
+                        <h5 class="card-title">Design Gráfico</h5>
+                        <p>35 aulas</p>
+                        <p class="fw-bold">R$ 59,90</p>
+                        <button class="btn btn-primary w-100">Ver curso</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 course" data-name="marketing">
+                <div class="card shadow course-card">
+                    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f" class="card-img-top">
+                    <div class="card-body">
+                        <h5 class="card-title">Marketing Digital</h5>
+                        <p>30 aulas</p>
+                        <p class="fw-bold">R$ 49,90</p>
+                        <button class="btn btn-primary w-100">Ver curso</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 course" data-name="excel">
+                <div class="card shadow course-card">
+                    <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71" class="card-img-top">
+                    <div class="card-body">
+                        <h5 class="card-title">Excel Completo</h5>
+                        <p>45 aulas</p>
+                        <p class="fw-bold">R$ 59,90</p>
+                        <button class="btn btn-primary w-100">Ver curso</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 curso" data-nome="redes" data-modalidade="presencial">
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31" class="card-img-top">
+                    <div class="card-body">
+                        <h5>Redes de Computadores</h5>
+                        <p>45 aulas</p>
+                        <p class="fw-bold">R$ 59,90</p>
+                        <button class="btn btn-primary w-100">Ver curso</button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <footer class="bg-dark text-white text-center p-4">
+        <p>© 2026 Plataforma de Cursos</p>
+    </footer>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
